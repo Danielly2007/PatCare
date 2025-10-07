@@ -170,17 +170,15 @@ main {
     font-weight: bold;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     background-color: #fff;
-    cursor: pointer; /* dá um feedback visual de botão */
+    cursor: pointer; 
 }
 
-/* 🎯 Efeito de zoom e destaque no hover */
 .card:hover {
     transform: scale(1.08);
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
-    border-color: #ff8c00; /* borda mais viva no hover */
+    border-color: #ff8c00;
 }
 
-/* Mantém tuas regras originais */
 h1 {
     text-align: center;
     font-size: 50px;
@@ -194,7 +192,7 @@ h1 {
     align-items: center;
     gap: 50px;
     margin: 50px 0 100px;
-    flex-wrap: wrap; /* 🔹 Faz o layout se adaptar bem em telas menores */
+    flex-wrap: wrap; 
 }
 
 .card h3 {
@@ -214,10 +212,82 @@ h1 {
     margin: 20px 0 -10px;
 }
 
-.card p {
+p {
     font-size: 18px;
     margin: 10px 0;
 }
+
+.PrincipaisPromo {
+  margin: 50px 0;
+}
+
+.carousel-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  max-width: 100%;
+  margin: 0 auto;
+  gap: 15px;
+}
+
+.carousel {
+  display: flex;
+  gap: 30px;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  padding: 20px 10px;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  font-size: 2.5rem;
+  color: #FA7205;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  user-select: none;
+}
+
+.nav-btn:hover {
+  transform: scale(1.2);
+}
+
+.rating {
+  color: #f7b500;
+  font-size: 22px;
+  margin: 5px 0;
+}
+
+.cardPromo {
+    width: 300px;
+    height: 500px;
+    border: black 2px solid;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fff;
+    cursor: pointer; 
+}
+
+.content {
+    margin: 30px;
+}
+
+.imgPromo {
+    width: 250px;
+    height: 250px;
+}
+
+.comprarBtn {
+    background-color: #FA7205;
+   border: none;
+   color: white;
+    padding: 10px 95px;
+    border-radius: 30px;
+}
+
 
 
 

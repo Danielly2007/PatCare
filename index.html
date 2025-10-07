@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pet Care</title>
-    <link rel="stylesheet" href="css/index.css">
     <link rel="stylesheet" href="css/configAll.css">
     <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+    
+    <link rel="stylesheet" href="css/index.css">
 
 </head>
 <body>
@@ -94,49 +94,182 @@
             </div>
         </section>
 
-        <section class="PrincipaisPromo">
+       <section class="PrincipaisPromo">
+  <h1>Principais Promoções</h1>
 
-            <h1>Principais Promoções</h1>
-            <div class="cards-container">
+  <div class="carousel-container">
+    <button class="nav-btn" id="prevPromo">&#10094;</button>
 
-                <div class="cardPromo">
-                    <img src="assets/img/icones/promocao1.png" alt="Card 1">
-                    <p>A partir de:</p>
-                    <div class="rating">
-                        <span class="star">&#9733;</span>
-                        <span class="star">&#9733;</span>
-                        <span class="star">&#9733;</span>
-                        <span class="star">&#9733;</span>
-                        <span class="star">&#9734;</span>
-                    </div>
-                    <h2>R$ 49,90</h2>
-                </div>
+    <div class="carousel" id="promoCarousel">
+      <div class="cardPromo">
+        <div class="content">
+          <img class="imgPromo" src="assets/img/produtos/Shampoo.svg" alt="Card 1">
+          <p>Linha Au.Migos Pets (o Boticário): Shampoo 5 em 1</p>
+          <div class="rating">
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+          </div>
+          <h2>R$ 87,50</h2>
+          <button class="comprarBtn">Comprar</button>
+        </div>
+      </div>
+      <div class="cardPromo">
+        <div class="content">
+          <img class="imgPromo" src="assets/img/produtos/PeluciaComida.svg" alt="Card 1">
+          <p>Kit 5 Pelúcias apito Pet Cães e Gatos</p>
+          <div class="rating">
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9734;</span>
+            <span class="star">&#9734;</span>
+          </div>
+          <h2>R$24,99</h2>
+          <button class="comprarBtn">Comprar</button>
+        </div>
+      </div>
+      <div class="cardPromo">
+        <div class="content">
+          <img class="imgPromo" src="assets/img/produtos/PeluciaMacaco.svg" alt="Card 1">
+          <p>Bichinho de Pelúcia Grande Brinquedo para Pet</p>
+          <div class="rating">
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9734;</span>
+            <span class="star">&#9734;</span>
+            <span class="star">&#9734;</span>
+          </div>
+          <h2>R$ 35,00</h2>
+          <button class="comprarBtn">Comprar</button>
+        </div>
+      </div>
+      <div class="cardPromo">
+        <div class="content">
+          <img class="imgPromo" src="assets/img/produtos/VaraDePena.svg" alt="Card 1">
+          <p>Petisco Natural para Cães Orelha Bovina LLPet 250g</p>
+          <div class="rating">
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9734;</span>
+          </div>
+          <h2>R$ 16,90</h2>
+          <button class="comprarBtn">Comprar</button>
+        </div>
+      </div>
+      <div class="cardPromo">
+        <div class="content">
+          <img class="imgPromo" src="assets/img/produtos/Shampoo.svg" alt="Card 1">
+          <p>Linha Au.Migos Pets (o Boticário): Shampoo 5 em 1</p>
+          <div class="rating">
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9734;</span>
+          </div>
+          <h2>R$ 87,50</h2>
+          <button class="comprarBtn">Comprar</button>
+        </div>
+      </div>
+      <div class="cardPromo">
+        <div class="content">
+          <img class="imgPromo" src="assets/img/produtos/PeluciaComida.svg" alt="Card 1">
+          <p>Kit 5 Pelúcias apito Pet Cães e Gatos</p>
+          <div class="rating">
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9734;</span>
+          </div>
+          <h2>R$24,99</h2>
+          <button class="comprarBtn">Comprar</button>
+        </div>
+      </div>
+      <div class="cardPromo">
+        <div class="content">
+          <img class="imgPromo" src="assets/img/produtos/PeluciaMacaco.svg" alt="Card 1">
+          <p>Bichinho de Pelúcia Grande Brinquedo para Pet</p>
+          <div class="rating">
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9734;</span>
+          </div>
+          <h2>R$ 35,00</h2>
+          <button class="comprarBtn">Comprar</button>
+        </div>
+      </div>
+      <div class="cardPromo">
+        <div class="content">
+          <img class="imgPromo" src="assets/img/produtos/VaraDePena.svg" alt="Card 1">
+          <p>Petisco Natural para Cães Orelha Bovina LLPet 250g</p>
+          <div class="rating">
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9734;</span>
+          </div>
+          <h2>R$ 16,90</h2>
+          <button class="comprarBtn">Comprar</button>
+        </div>
+      </div>
+     
+    </div>
 
-            </div>
+    <button class="nav-btn" id="nextPromo">&#10095;</button>
+  </div>
+</section>
 
-        </section>
 
     </main>
 
     <!-- fim da main -->
+
+    
             
 </body>
 
-  <script>
+ <script>
+  // --- Carrossel de botões (serviços, etc.) ---
   const carrossel = document.querySelector('.carrossel');
   const prev = document.getElementById('prev');
   const next = document.getElementById('next');
 
-  const scrollAmount = 250;
+  const scrollAmountButtons = 250;
 
   next.addEventListener('click', () => {
-    carrossel.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+    carrossel.scrollBy({ left: scrollAmountButtons, behavior: 'smooth' });
   });
 
   prev.addEventListener('click', () => {
-    carrossel.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+    carrossel.scrollBy({ left: -scrollAmountButtons, behavior: 'smooth' });
+  });
+
+
+  // --- Carrossel de promoções (cards) ---
+  const promoCarousel = document.getElementById('promoCarousel');
+  const nextPromo = document.getElementById('nextPromo');
+  const prevPromo = document.getElementById('prevPromo');
+
+  const scrollAmountPromo = 340; // ajusta conforme o tamanho do cardPromo
+
+  nextPromo.addEventListener('click', () => {
+    promoCarousel.scrollBy({ left: scrollAmountPromo, behavior: 'smooth' });
+  });
+
+  prevPromo.addEventListener('click', () => {
+    promoCarousel.scrollBy({ left: -scrollAmountPromo, behavior: 'smooth' });
   });
 </script>
+
 
 
 
