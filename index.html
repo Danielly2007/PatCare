@@ -12,9 +12,9 @@
     <!-- inicio do header -->
     <header>
         <div class="logo-search">
-            <img src="assets/img/logo.svg" alt="Logo">
+            <img src="assets/img/icones/logo.svg" alt="Logo">
             <input type="text" placeholder="Pesquisar">
-            <Button> <img src="assets/img/LupaPesquisar.svg" alt="Lupa de Pesquisar"></Button>
+            <Button> <img src="assets/img/icones/LupaPesquisar.svg" alt="Lupa de Pesquisar"></Button>
         </div>
 
         <div class="menu">
@@ -29,5 +29,67 @@
         </div>
     </header>
     <!-- fim do header -->
+
+    <!-- inicio do main -->
+    <main>
+
+        <section class="hero">
+
+            <img src="assets/img/banners/bannerPrincipal.svg" alt="Banner Principal">
+
+        </section>
+
+        <section class="carrossel-section">
+
+         <img class="decorationIcon" src="assets/img/icones/osso.svg" alt="osso decorativo">
+
+        
+        <div class="carrossel-container">
+        <button class="btn-nav" id="prev">&#10094;</button>
+
+        <div class="carrossel">
+            <button class="btn-item">Adoção</button>
+            <button class="btn-item">Vacinação</button>
+            <button class="btn-item">Banho e Tosa</button>
+            <button class="btn-item">Gato</button>
+            <button class="btn-item">Cachorro</button>
+            <button class="btn-item">Produtos</button>
+            <button class="btn-item">Promoções</button>
+            <button class="btn-item">Convênio</button>
+        </div>
+      
+        <button class="btn-nav" id="next">&#10095;</button>
+        </div>
+
+        <img class="decorationIcon" src="assets/img/icones/pata.svg" alt="pata decorativa">
+
+        </section>
+
+
+
+    </main>
+
+    <!-- fim da main -->
+            
 </body>
+
+  <script>
+  const carrossel = document.querySelector('.carrossel');
+  const prev = document.getElementById('prev');
+  const next = document.getElementById('next');
+
+  const scrollAmount = 250; // distância de cada movimento
+
+  next.addEventListener('click', () => {
+    carrossel.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+  });
+
+  prev.addEventListener('click', () => {
+    carrossel.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+  });
+</script>
+
+
+
+
 </html>

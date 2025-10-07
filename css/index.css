@@ -1,5 +1,13 @@
 header {
     height: 130px;
+    position: fixed;
+     margin: 0;
+  padding: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
 }
 
 .logo-search {
@@ -72,3 +80,82 @@ header {
     padding: 14px 70px;
     font-weight: bold;
 }
+
+
+main {
+    margin-top: 130px;
+
+}
+
+.hero img {
+    width: 98%;
+    height: 520px;
+    display: block;
+    margin: 0 auto;
+}
+
+.carrossel-section {
+    margin-top: -130px;
+}
+
+.carrossel-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%; 
+  position: relative;
+}
+
+.carrossel {
+  display: flex;
+  overflow-x: hidden; 
+  scroll-behavior: smooth;
+  gap: 15px;
+  padding: 10px;
+}
+
+.btn-item {
+  background-color: #dfe3cf;
+  border: none;
+  border-radius: 20px;
+  padding: 2dvh 70px;
+  font-weight: bold;
+  font-size: 2rem;
+  color: #4a4a4a;
+  white-space: nowrap;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-item:hover {
+  background-color: #EEB07C;
+}
+
+.btn-nav {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #EEB07C;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.2s ease;
+  padding: 0 10px;
+}
+
+.btn-nav:hover {
+  transform: scale(1.2);
+}
+
+.btn-nav:focus {
+  outline: none;
+}
+
+.decorationIcon {
+  margin: 10px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+}
+
