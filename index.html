@@ -233,12 +233,50 @@
 
     <!-- fim da main -->
 
-    
+    <!-- inicio do footer -->
+
+        <footer>
+            <div class="footer-container">
+            <img class="logoFooter" src="assets/img/icones/logo.svg" alt="">
+             <div class="cardFooter">
+        <div class="contentFooter">
+          <h2>Sobre nós</h2>
+          <p class="footerP">Loja: Av. Brasil, 3077 (Ao lado da Havan)-Centro, Balneário Camboriú - SC, 88330-060</p>
+          <p class="footerP">Hospital Veterinário 24h: R. 2650, 722 - Centro, Balneário Camboriú - SC, 88330-383</p>
+          <p class="footerP">(31) 98765-1234</p>
+        </div>
+      </div>
+             <div class="cardFooter">
+        <div class="contentFooter">
+          <h2>Filiais</h2>
+          <p class="footerP">VIP Pets.</p>
+          <p class="footerP">Boutique de Pets.</p>
+          <p class="footerP">Refúgio Pet Shop</p>
+          <p class="footerP">Patas de Luxo.</p>
+          <p class="footerP">Tosa de Ouro.</p>
+        </div>
+      </div>
+             <div class="cardFooter">
+        <div class="contentFooter">
+          <h2>Parceiros</h2>
+          <p class="footerP">Cãopanhia Pet Shop.</p>
+          <p class="footerP">Pelos e Patas.</p>
+          <p class="footerP">Aumigo Pet Shop.</p>
+          <p class="footerP">Pet Show.</p>
+          <p class="footerP">PontoCão Pet Shop.</p>
+          <p class="footerP">Mania de Bicho.</p>
+          
+
+        </div>
+      </div>
+      </div>
+        </footer>
+
+     <!-- fim do footer -->
             
 </body>
 
  <script>
-  // --- Carrossel de botões (serviços, etc.) ---
   const carrossel = document.querySelector('.carrossel');
   const prev = document.getElementById('prev');
   const next = document.getElementById('next');
@@ -254,12 +292,11 @@
   });
 
 
-  // --- Carrossel de promoções (cards) ---
   const promoCarousel = document.getElementById('promoCarousel');
   const nextPromo = document.getElementById('nextPromo');
   const prevPromo = document.getElementById('prevPromo');
 
-  const scrollAmountPromo = 340; // ajusta conforme o tamanho do cardPromo
+  const scrollAmountPromo = 340; 
 
   nextPromo.addEventListener('click', () => {
     promoCarousel.scrollBy({ left: scrollAmountPromo, behavior: 'smooth' });

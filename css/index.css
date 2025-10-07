@@ -1,13 +1,13 @@
 header {
     height: 130px;
     position: fixed;
-     margin: 0;
-  padding: 0;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 1000;
+    margin: 0;
+    padding: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
 }
 
 .logo-search {
@@ -288,6 +288,24 @@ p {
     border-radius: 30px;
 }
 
+footer {
+    background-color: #82D2DC;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+    gap: 90px;
+    width: 100%;
+}
+
+.contentFooter {
+    width: 200px;
+    height: 200px;
+    margin-top: -130px;
+}
 
 
 
