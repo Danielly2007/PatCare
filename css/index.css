@@ -123,9 +123,9 @@ main {
   font-size: 2rem;
   color: #4a4a4a;
   white-space: nowrap;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
   cursor: pointer;
   transition: all 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 .btn-item:hover {
@@ -158,4 +158,67 @@ main {
   justify-content: center;
   margin-top: 50px;
 }
+
+.card {
+    width: 300px;
+    height: 300px;
+    border: #FA7205 4px solid;
+    border-radius: 30px;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fff;
+    cursor: pointer; /* dá um feedback visual de botão */
+}
+
+/* 🎯 Efeito de zoom e destaque no hover */
+.card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    border-color: #ff8c00; /* borda mais viva no hover */
+}
+
+/* Mantém tuas regras originais */
+h1 {
+    text-align: center;
+    font-size: 50px;
+    margin-top: 50px;
+    color: #333;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin: 50px 0 100px;
+    flex-wrap: wrap; /* 🔹 Faz o layout se adaptar bem em telas menores */
+}
+
+.card h3 {
+    margin-top: 20px;
+    font-size: 40px;
+    color: #333;
+}
+
+.card h2 {
+    font-size: 30px;
+    margin-top: -10px;
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+    margin: 20px 0 -10px;
+}
+
+.card p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+
+
 

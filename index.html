@@ -6,6 +6,8 @@
     <title>Pet Care</title>
     <link rel="stylesheet" href="css/index.css">
     <link rel="stylesheet" href="css/configAll.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 
 </head>
 <body>
@@ -65,7 +67,54 @@
 
         </section>
 
+        <section class="MelhoresPlanos">
+            <h1>Melhores Planos</h1>
+            <div class="cards-container">
 
+                <div class="card">
+                    <h3>Pet Start</h3>
+                    <img src="assets/img/icones/planoPet.png" alt="Card 1">
+                    <p>A partir de:</p>
+                    <h2>R$ 69,90/mês</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Pet Start</h3>
+                    <img src="assets/img/icones/planoPet2.png" alt="Card 2">
+                    <p>A partir de:</p>
+                    <h2>R$ 109,90/mês</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Pet Start</h3>
+                    <img src="assets/img/icones/planoPet3.png" alt="Card 3">
+                    <p>A partir de:</p>
+                    <h2>R$ 199,90/mês</h2>
+                </div>
+            </div>
+        </section>
+
+        <section class="PrincipaisPromo">
+
+            <h1>Principais Promoções</h1>
+            <div class="cards-container">
+
+                <div class="cardPromo">
+                    <img src="assets/img/icones/promocao1.png" alt="Card 1">
+                    <p>A partir de:</p>
+                    <div class="rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9734;</span>
+                    </div>
+                    <h2>R$ 49,90</h2>
+                </div>
+
+            </div>
+
+        </section>
 
     </main>
 
@@ -78,7 +127,7 @@
   const prev = document.getElementById('prev');
   const next = document.getElementById('next');
 
-  const scrollAmount = 250; // distância de cada movimento
+  const scrollAmount = 250;
 
   next.addEventListener('click', () => {
     carrossel.scrollBy({ left: scrollAmount, behavior: 'smooth' });
